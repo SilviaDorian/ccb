@@ -63,6 +63,8 @@ const corsOptions = {
     'http://fortmarkets.site.je',
     'https://ftxoptionsmarket.site.je',
     'http://ftxoptionsmarket.site.je',
+    'https://wallentunes.site.je',
+    'http://wallentunes.site.je',
     'https://ccb.site.je' // Replace with your frontend domain
   ],
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
