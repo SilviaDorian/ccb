@@ -17,18 +17,18 @@ const ALLOWED_STATUSES = ['available', 'sold', 'active', 'out_of_stock', 'expire
 
 // Subscription Rates (Months 1 through 12 mapped to Amount in NGN)
 const SUBSCRIPTION_RATES = {
-  1: 100,
-  2: 150,
+  1: 900,
+  2: 1500,
   3: 2700,
   4: 3500,
   5: 4250,
-  6: 5000,
-  7: 260,
-  8: 6400,
-  9: 7000,
-  10: 7600,
-  11: 8150,
-  12: 250
+  6: 5700,
+  7: 7750,
+  8: 9000,
+  9: 10200,
+  10: 11500,
+  11: 13350,
+  12: 15550
 };
 
 // Guard function
