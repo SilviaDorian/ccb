@@ -50,6 +50,25 @@ router.post('/', async (req, res) => {
       return error(res, 'Please provide either an email address or a phone number to register', 400);
     }
 
+    // --- NEW: Format & Length Validation (No OTP Required) ---
+    if (identifierEmail) {
+      // Checks for standard format: text@domain.suffix (e.g. .com, .ng, .org, .net)
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+      if (!emailRegex.test(identifierEmail)) {
+        return error(res, 'Please enter a valid email address (e.g., name@gmail.com)', 400);
+      }
+    }
+
+    if (identifierPhone) {
+      // Strip spaces, dashes, or leading '+' to count pure digits
+      const numericPhone = identifierPhone.replace(/[\s\-+()]/g, '');
+      // Must be digits only and between 10 and 15 digits (covers 080... 11-digit & 234... 13-digit)
+      if (!/^\d{10,15}$/.test(numericPhone)) {
+        return error(res, 'Please enter a valid phone number (10 to 15 digits)', 400);
+      }
+    }
+    // ---------------------------------------------------------
+
     if (!password || password.length < 6) {
       return error(res, 'Password is required and must be at least 6 characters', 400);
     }
