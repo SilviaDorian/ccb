@@ -61,8 +61,8 @@ const corsOptions = {
     'http://localhost:5173',
     'https://ftxmarketoptions.site.je',
     'http://ftxmarketoptions.site.je',
-    'https://ftxoptionsmarket.site.je',
-    'http://ftxoptionsmarket.site.je',
+    'https://meridianoptions.site.je',
+    'http://meridianoptions.site.je',
     'https://wallentunes.site.je',
     'http://wallentunes.site.je',
     'https://ccb.site.je' // Replace with your frontend domain
